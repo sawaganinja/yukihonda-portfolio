@@ -577,9 +577,79 @@ function About() {
 }
 
 /* ── Contact ─────────────────────────────── */
+const WEB3FORMS_ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_KEY || '106bcd2a-b4ba-4e47-9ad0-7653bc0ae296'
+
 function Contact() {
-  const [sent, setSent] = useState(false)
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => { e.preventDefault(); setSent(true) }
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
+  const [errorMsg, setErrorMsg] = useState('')
+  const [copiedMail, setCopiedMail] = useState(false)
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault()
+    const form = e.currentTarget
+    const formData = new FormData(form)
+
+    // Honeypot check
+    if (formData.get('botcheck')) return
+
+    const name = String(formData.get('name') || '').trim()
+    const email = String(formData.get('email') || '').trim()
+    const inquiryType = String(formData.get('inquiry_type') || '').trim()
+    const message = String(formData.get('message') || '').trim()
+
+    if (!name || !email || !inquiryType || !message) {
+      setStatus('error')
+      setErrorMsg('すべての必須項目をご入力ください。')
+      return
+    }
+
+    if (!WEB3FORMS_ACCESS_KEY) {
+      setStatus('error')
+      setErrorMsg('現在フォーム設定の更新中です。お手数ですが下記のメールアドレスまたはInstagram DMよりご連絡ください。')
+      return
+    }
+
+    setStatus('sending')
+    setErrorMsg('')
+
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `【蟹と狼.art お問い合わせ】${inquiryType}（${name}様）`,
+          from_name: '蟹と狼.art Contact Form',
+          name,
+          email,
+          replyto: email,
+          inquiry_type: inquiryType,
+          message,
+        }),
+      })
+      const data = await res.json()
+      if (res.ok && data.success) {
+        form.reset()
+        setStatus('sent')
+      } else {
+        setStatus('error')
+        setErrorMsg('送信に失敗しました。時間をおいて再度お試しいただくか、メールにてご連絡ください。')
+      }
+    } catch {
+      setStatus('error')
+      setErrorMsg('通信エラーが発生しました。ネットワーク接続をご確認のうえ再度お試しください。')
+    }
+  }
+
+  const copyEmail = () => {
+    navigator.clipboard?.writeText('contact@yuuki-honda.com')
+    setCopiedMail(true)
+    setTimeout(() => setCopiedMail(false), 1800)
+  }
+
   return (
     <section id="contact" className="contact section-pad">
       <div className="container">
@@ -593,44 +663,105 @@ function Contact() {
               撮影依頼・プロジェクトのご相談など、お気軽にご連絡ください。
               内容を確認の上、2〜3営業日以内にご返信いたします。
             </p>
-            <p className="contact__sns-note">
-              撮影会・ポップアップの最新情報は各SNSにてご案内しています。
-            </p>
+            <div className="contact__sns-note">
+              <p>撮影会・ポップアップの最新情報は各SNSにてご案内しています。</p>
+              <p style={{ marginTop: '0.65rem' }}>
+                Direct Mail:{' '}
+                <button
+                  type="button"
+                  onClick={copyEmail}
+                  style={{
+                    background: 'none',
+                    border: 'none',
+                    padding: 0,
+                    color: 'var(--text)',
+                    textDecoration: 'underline',
+                    cursor: 'pointer',
+                    fontFamily: 'inherit',
+                    fontSize: 'inherit',
+                  }}
+                >
+                  contact@yuuki-honda.com {copiedMail ? '（コピーしました ✓）' : '（クリックでコピー）'}
+                </button>
+              </p>
+            </div>
           </div>
           <div>
-            {sent ? (
+            {status === 'sent' ? (
               <div className="sent-box">
                 <p>Thank you.</p>
-                <p>メッセージを受け取りました。<br />近日中にご返信いたします。</p>
+                <p>メッセージを受け取りました。<br />内容を確認の上、2〜3営業日以内にご返信いたします。</p>
+                <button
+                  type="button"
+                  onClick={() => setStatus('idle')}
+                  style={{
+                    marginTop: '1.5rem',
+                    background: 'none',
+                    border: '1px solid var(--border)',
+                    padding: '0.55rem 1.1rem',
+                    fontSize: '0.72rem',
+                    color: 'var(--text-dim)',
+                    cursor: 'pointer',
+                  }}
+                >
+                  フォームに戻る
+                </button>
               </div>
             ) : (
-              <form className="contact__form" onSubmit={handleSubmit} noValidate>
+              <form className="contact__form" onSubmit={handleSubmit}>
+                <input
+                  type="checkbox"
+                  name="botcheck"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  style={{ display: 'none' }}
+                />
                 <div className="form-field">
                   <label htmlFor="f-name">お名前 / Name</label>
-                  <input id="f-name" type="text" placeholder="Taro Yamada" required />
+                  <input id="f-name" name="name" type="text" placeholder="Taro Yamada" required />
                 </div>
                 <div className="form-field">
                   <label htmlFor="f-email">メールアドレス / Email</label>
-                  <input id="f-email" type="email" placeholder="your@email.com" required />
+                  <input id="f-email" name="email" type="email" placeholder="your@email.com" required />
                 </div>
                 <div className="form-field">
                   <label htmlFor="f-type">お問い合わせ種別 / Type</label>
-                  <select id="f-type" required defaultValue="">
+                  <select id="f-type" name="inquiry_type" required defaultValue="">
                     <option value="" disabled>選択してください</option>
-                    <option>Standard Session（デジタルポートレート）</option>
-                    <option>Wet Plate Session（湿板ポートレート）</option>
-                    <option>Pixelplate（デジタル＆アナログ）</option>
-                    <option>Premium Anniversary（記念撮影・お寺や神社への出張等）</option>
-                    <option>作品・デジタルアートのガラス湿板化（コラボ・特注制作）</option>
-                    <option>その他（ご質問・プロジェクト相談等）</option>
+                    <option value="Standard Session（デジタルポートレート）">Standard Session（デジタルポートレート）</option>
+                    <option value="Wet Plate Session（湿板ポートレート）">Wet Plate Session（湿板ポートレート）</option>
+                    <option value="Pixelplate（デジタル＆アナログ）">Pixelplate（デジタル＆アナログ）</option>
+                    <option value="Premium Anniversary（記念撮影・出張等）">Premium Anniversary（記念撮影・お寺や神社への出張等）</option>
+                    <option value="作品・デジタルアートのガラス湿板化（コラボ・特注）">作品・デジタルアートのガラス湿板化（コラボ・特注制作）</option>
+                    <option value="Photolas（掲載情報の修正・削除・スポット推薦）">Photolas（掲載情報の修正・削除・スポット推薦）</option>
+                    <option value="その他（ご質問・プロジェクト相談等）">その他（ご質問・プロジェクト相談等）</option>
                   </select>
                 </div>
                 <div className="form-field">
                   <label htmlFor="f-msg">メッセージ / Message</label>
-                  <textarea id="f-msg" rows={5}
-                    placeholder="ご依頼内容、ご希望の日程、その他ご質問などをご記入ください。" required />
+                  <textarea
+                    id="f-msg"
+                    name="message"
+                    rows={5}
+                    placeholder="ご依頼内容、ご希望の日程、その他ご質問などをご記入ください。"
+                    required
+                  />
                 </div>
-                <button type="submit" className="btn-submit">Send Message →</button>
+
+                {status === 'error' && errorMsg && (
+                  <p style={{ fontSize: '0.8rem', color: 'var(--rust-red)', lineHeight: 1.6 }}>
+                    {errorMsg}
+                  </p>
+                )}
+
+                <button
+                  type="submit"
+                  className="btn-submit"
+                  disabled={status === 'sending'}
+                  style={status === 'sending' ? { opacity: 0.6, cursor: 'wait' } : undefined}
+                >
+                  {status === 'sending' ? 'Sending...' : 'Send Message →'}
+                </button>
               </form>
             )}
           </div>
