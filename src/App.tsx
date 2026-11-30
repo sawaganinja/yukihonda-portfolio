@@ -117,7 +117,7 @@ function Hero() {
       <div className="hero__grid" />
       <div className="hero__content">
         <p className="hero__eyebrow">KANI TO OKAMI — KYOTO</p>
-        <h1 className="hero__title" style={{ letterSpacing: '0.08em', lineHeight: 1.15 }}>蟹と狼</h1>
+        <h1 className="hero__title">蟹と狼</h1>
         <p className="hero__subtitle">Yuuki Honda — Photographer / 寫眞家 本田優生</p>
       </div>
       <div className="hero__scroll" aria-hidden="true">Scroll</div>
