@@ -72,7 +72,7 @@ function Nav({ theme, toggleTheme }: { theme: string; toggleTheme: () => void })
         <div className="nav__inner">
           <a href="#top" className="nav__logo" onClick={close}>
             <img src="/logo.png" alt="蟹と狼.art ロゴ" style={{ height: '32px', width: 'auto' }} />
-            <span className="nav__logo-text" style={{ display: 'none' }}>蟹と狼<span>.art</span></span>
+            <span className="nav__logo-text">蟹と狼<span>.art</span></span>
           </a>
           <div className="nav__right">
             <div className="nav__links">
@@ -116,8 +116,9 @@ function Hero() {
       <div className="hero__overlay" />
       <div className="hero__grid" />
       <div className="hero__content">
-        <p className="hero__eyebrow">寫眞家 / Photographer</p>
-        <h1 className="hero__title">Yuuki<br /><em>Honda</em></h1>
+        <p className="hero__eyebrow">KANI TO OKAMI — KYOTO</p>
+        <h1 className="hero__title" style={{ letterSpacing: '0.08em', lineHeight: 1.15 }}>蟹と狼</h1>
+        <p className="hero__subtitle">Yuuki Honda — Photographer / 寫眞家 本田優生</p>
       </div>
       <div className="hero__scroll" aria-hidden="true">Scroll</div>
     </section>
