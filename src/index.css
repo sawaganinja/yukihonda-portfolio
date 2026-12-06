@@ -611,3 +611,77 @@ h1,h2,h3{font-family:var(--font-serif);font-weight:300;line-height:1.15;}
 .lightbox__meta-title{font-family:var(--font-serif);font-size:1.1rem;font-weight:300;color:rgba(240,237,232,.85);}
 .view-work-link{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.5rem;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--rust-red);cursor:pointer;background:none;border:none;padding:0;transition:gap .2s;}
 .view-work-link:hover{gap:.7rem;}
+
+/* ── PHOTOLAS STRIP (Operated Web Archive) ─ */
+.photolas-strip{
+  background:var(--bg-surface);
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  padding:clamp(1.6rem,3vw,2.4rem) 0;
+}
+.photolas-strip__card{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1.5rem;
+  padding:1.15rem 1.5rem;
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-left:3px solid var(--rust-red);
+  border-radius:2px;
+  transition:border-color .25s ease, transform .25s ease;
+}
+.photolas-strip__card:hover{
+  border-color:var(--border-hov);
+  border-left-color:var(--rust-red);
+  transform:translateY(-1px);
+}
+.photolas-strip__label{
+  font-size:.62rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--rust-red);
+  margin-bottom:.3rem;
+}
+.photolas-strip__heading{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:.45rem .9rem;
+}
+.photolas-strip__title{
+  font-family:var(--font-serif);
+  font-size:clamp(1.25rem,2.2vw,1.6rem);
+  font-weight:400;
+  letter-spacing:.06em;
+  color:var(--text);
+}
+.photolas-strip__desc{
+  font-size:.78rem;
+  color:var(--text-dim);
+  line-height:1.6;
+}
+.photolas-strip__cta{
+  flex-shrink:0;
+  font-size:.7rem;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  padding:.55rem 1.15rem;
+  border:1px solid var(--border-hov);
+  border-radius:2px;
+  color:var(--text-dim);
+  transition:color .2s ease, border-color .2s ease, background .2s ease;
+  white-space:nowrap;
+}
+.photolas-strip__card:hover .photolas-strip__cta{
+  color:var(--rust-red);
+  border-color:var(--rust-red);
+}
+@media (max-width:720px){
+  .photolas-strip__card{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:1rem;
+    padding:1.1rem 1.15rem;
+  }
+}

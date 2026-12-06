@@ -80,6 +80,7 @@ function Nav({ theme, toggleTheme }: { theme: string; toggleTheme: () => void })
               <a href="#projects">Projects</a>
               <a href="#works">Works</a>
               <a href="#about">About</a>
+              <a href="https://photolas.org" target="_blank" rel="noopener noreferrer">Photolas ↗</a>
               <a href="#contact" className="nav__contact-btn">Contact</a>
             </div>
             <button className="theme-toggle" onClick={toggleTheme} aria-label="テーマ切替">
@@ -99,6 +100,7 @@ function Nav({ theme, toggleTheme }: { theme: string; toggleTheme: () => void })
         <a href="#projects"  onClick={close}>Projects</a>
         <a href="#works"     onClick={close}>Works</a>
         <a href="#about"     onClick={close}>About</a>
+        <a href="https://photolas.org" target="_blank" rel="noopener noreferrer" onClick={close}>Photolas ↗</a>
         <a href="#contact"   onClick={close}>Contact</a>
         <button className="theme-toggle" onClick={() => { toggleTheme(); close() }}>
           {theme === 'dark' ? '☀ Light' : '☽ Dark'}
@@ -125,6 +127,33 @@ function Hero() {
   )
 }
 
+/* ── Photolas Strip (Operated Web Archive) ─ */
+function PhotolasStrip() {
+  return (
+    <section aria-label="運営Webサイト Photolas" className="photolas-strip">
+      <div className="container">
+        <a
+          href="https://photolas.org"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="photolas-strip__card"
+        >
+          <div>
+            <p className="photolas-strip__label">Operated Web Archive / 運営サイト</p>
+            <div className="photolas-strip__heading">
+              <span className="photolas-strip__title">Photolas</span>
+              <span className="photolas-strip__desc">
+                世界の古典写真・手焼き暗室のスポット地図と写真技法年表
+              </span>
+            </div>
+          </div>
+          <span className="photolas-strip__cta">photolas.org ↗</span>
+        </a>
+      </div>
+    </section>
+  )
+}
+
 /* ── Services ────────────────────────────── */
 function Services({ onViewWork }: { onViewWork: (f: Filter) => void }) {
   const goto = (f: Filter) => {
@@ -138,7 +167,7 @@ function Services({ onViewWork }: { onViewWork: (f: Filter) => void }) {
     <section id="services" className="services section-pad">
       <div className="container">
         <p className="section-label">
-          Services / 撮影依頼 <span style={{ fontSize: '0.7rem', opacity: 0.65, fontWeight: 'normal', letterSpacing: '0.04em' }}>（※表記価格は税別）</span>
+          Services / 撮影依頼 <span style={{ fontSize: '0.7rem', opacity: 0.65, fontWeight: 'normal', letterSpacing: '0.04em' }}>（※表記価格はすべて税込）</span>
         </p>
         <h2 style={{ fontSize:'clamp(2rem,4vw,3.5rem)', fontWeight:300 }}>
           Portraits through<br />
@@ -168,9 +197,9 @@ function Services({ onViewWork }: { onViewWork: (f: Filter) => void }) {
               <div className="menu-box">
                 <p className="menu-box__label">Executive メニュー</p>
                 {[
-                  { name:'Standard Session', note:'デジタルデータ納品', price:'¥70,000〜' },
-                  { name:'Wet Plate Session', note:'湿板写真による一点制作', price:'¥90,000〜' },
-                  { name:'Pixelplate', note:'デジタル＆アナログのハイブリッド', badge:true, price:'¥50,000〜' },
+                  { name:'Standard Session', note:'デジタルデータ納品', price:'¥77,000〜' },
+                  { name:'Wet Plate Session', note:'湿板写真による一点制作', price:'¥99,000〜' },
+                  { name:'Pixelplate', note:'デジタル＆アナログのハイブリッド', badge:true, price:'¥55,000〜' },
                 ].map(item => (
                   <div className="menu-row" key={item.name}>
                     <div>
@@ -184,7 +213,6 @@ function Services({ onViewWork }: { onViewWork: (f: Filter) => void }) {
                   </div>
                 ))}
                 <p className="menu-note">
-                  ※ 表記価格は税別となります（別途消費税を申し受けます）。<br />
                   ※ 日程、料金の詳細などはフォームよりご連絡ください。<br />
                   撮影会・出張等も承ります。
                 </p>
@@ -198,7 +226,7 @@ function Services({ onViewWork }: { onViewWork: (f: Filter) => void }) {
             <h3 className="service-card__title">Premium Anniversary</h3>
             <p className="service-card__sub" style={{ display: 'flex', justifyContent: 'space-between' }}>
               <span>家族・記念ロケーション撮影</span>
-              <span style={{ color: 'var(--rust-red)' }}>¥60,000〜</span>
+              <span style={{ color: 'var(--rust-red)' }}>¥66,000〜</span>
             </p>
             <p className="service-card__desc">
               ご希望のロケーション（お寺や神社など）での記念撮影。（七五三、成人式、ウェディングなど）<br />
@@ -232,18 +260,17 @@ function Services({ onViewWork }: { onViewWork: (f: Filter) => void }) {
               </div>
               <div className="travel-fee-box__row">
                 <span>京都市外</span>
-                <span className="travel-fee-box__price">¥5,000〜¥8,000</span>
+                <span className="travel-fee-box__price">¥5,500〜¥8,800</span>
               </div>
               <div className="travel-fee-box__row">
                 <span>大阪府・滋賀県</span>
-                <span className="travel-fee-box__price">¥5,000</span>
+                <span className="travel-fee-box__price">¥5,500</span>
               </div>
               <div className="travel-fee-box__row">
                 <span>兵庫県・奈良県</span>
-                <span className="travel-fee-box__price">¥8,000</span>
+                <span className="travel-fee-box__price">¥8,800</span>
               </div>
               <p className="travel-fee-box__note">
-                ※ 表記価格はすべて税別となります（別途消費税を申し受けます）。<br />
                 ※ 上記価格はあくまで目安です。その他の地域は要相談。有料駐車場を利用する場合は実費別途となります。
               </p>
             </div>
@@ -295,7 +322,7 @@ function Services({ onViewWork }: { onViewWork: (f: Filter) => void }) {
               <div className="menu-box">
                 <p className="menu-box__label">サポート メニュー</p>
                 {[
-                  { name:'初回オンラインセッション', note:'初回1時間の相談を含むセッションを行います。お問い合わせはメールでご連絡ください。', price:'¥5,000' },
+                  { name:'初回オンラインセッション', note:'初回1時間の相談を含むセッションを行います。お問い合わせはメールでご連絡ください。', price:'¥5,500' },
                   { name:'プロジェクトサポート', note:'要相談', price:'初回オンラインセッション後にお見積もり' },
                 ].map(item => (
                   <div className="menu-row" key={item.name}>
@@ -306,9 +333,6 @@ function Services({ onViewWork }: { onViewWork: (f: Filter) => void }) {
                     <p className="menu-row__price">{item.price}</p>
                   </div>
                 ))}
-                <p className="menu-note">
-                  ※ 表記価格は税別となります（別途消費税を申し受けます）。
-                </p>
               </div>
             </div>
           </div>
@@ -783,6 +807,7 @@ function Footer() {
         </a>
         <p className="footer__copy">© 2026 Yuuki Honda. All rights reserved.</p>
         <nav className="footer__social" aria-label="SNSリンク">
+          <a href="https://photolas.org" target="_blank" rel="noopener noreferrer">Photolas</a>
           <a href="https://www.instagram.com/honda_yuuki_photo/" target="_blank" rel="noopener noreferrer">Instagram</a>
           <a href="https://x.com/honyu1983" target="_blank" rel="noopener noreferrer">X / Twitter</a>
           <a href="mailto:contact@yuuki-honda.com">Mail</a>
@@ -802,6 +827,7 @@ export default function App() {
       <Nav theme={theme} toggleTheme={toggle} />
       <main>
         <Hero />
+        <PhotolasStrip />
         <Services onViewWork={setWorksFilter} />
         <Projects />
         <Works activeFilter={worksFilter} setActiveFilter={setWorksFilter} />
