@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kanitookami.art/sitemap.xml
+# Canonical sitemap & LLM context
+Sitemap: https://www.kanitookami.art/sitemap.xml
