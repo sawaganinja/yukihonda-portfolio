@@ -222,6 +222,22 @@ const PROJECTS: ProjectItem[] = [
 /* ── CV: Current & Upcoming (Featured) ───── */
 const CURRENT_CV: CurrentCvItem[] = [
   {
+    statusJa: '公開中',
+    statusEn: 'Featured',
+    date: '2026.12',
+    categoryJa: 'Media',
+    categoryEn: 'Media',
+    titleJa: 'AlternativePhotography.com × InMyDarkroom 特集記事掲載',
+    titleEn: 'AlternativePhotography.com × InMyDarkroom — Featured Darkroom',
+    venueJa: '執筆：Malin Fabbri（AlternativePhotography.com 編集長）',
+    venueEn: 'Written by Malin Fabbri, Editor of AlternativePhotography.com',
+    detailJa:
+      'イタリア発の世界の暗室アーカイブ『InMyDarkroom』との特集記事にて、京都・大原の湿板暗室がオルタナティブ・プロセスの一例として写真5枚とともに紹介されました。',
+    detailEn:
+      'Featured alongside darkrooms in Melbourne, Paris, Berlin, and Italy with five photographs highlighting wet plate collodion work on glass plates in Kyoto.',
+    href: 'https://www.alternativephotography.com/in-my-darkroom/',
+  },
+  {
     statusJa: '開催中',
     statusEn: 'On View',
     date: '2026.11.21 – 12.26',
