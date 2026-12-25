@@ -1,49 +1,51 @@
 # 蟹と狼.art — Yuuki Honda (本田優生)
 
-> Wet Plate Collodion Artist & Photographer based in Ohara, Kyoto, Japan.
+> Wet Plate Collodion Artist, Educator, Darkroom Consultant & Archive Curator based in Ohara, Kyoto, Japan.
 > "Fixing quiet presence onto glass."
-> Official Website: https://www.kanitookami.art/
+>
+> - Official Website: https://www.kanitookami.art/
+> - Complete Bilingual Dossier (Full Text for LLMs): https://www.kanitookami.art/llms-full.txt
+> - Founded Global Archive (Photolas): https://photolas.org/ (EN: https://photolas.org/en)
+> - Last Updated: 2026-12-25
 
 ## Overview / 概要
-Yuuki Honda (本田優生, b. 1983) is a Japanese photographer and wet plate collodion artist based in the mountain village of Ohara, Kyoto, operating under the studio name **Kani to Okami (蟹と狼)**.
-After 18 years in commercial photography, he focuses on 19th-century wet plate collodion (ambrotype and tintype on glass and metal), exploring photography as a physical, enduring object that holds light and quiet presence.
-He also founded and curates **Photolas (https://photolas.org/)**, an open bilingual global directory and historical process timeline for classical photography and independent wet darkrooms.
+**Yuuki Honda (本田優生, b. 1983)** is a Japanese wet plate collodion artist and photographer based in Ohara, Kyoto, operating under the studio name **Kani to Okami (蟹と狼)**.
+Following 18 years in commercial photography, he focuses on 19th-century wet plate collodion (ambrotype on glass and tintype on metal), contemporary art collaborations, wet-plate workshops, darkroom design & chemistry consulting for domestic and international practitioners, and building a custom mobile darkroom van.
 
-## Core Projects / 主な作品・プロジェクト
-- **記憶の解像 (Resolution of Memory, 2026–)**: Core artwork series using fine mesh screens, 1851 clear-glass wet plate collodion (ambrotype), and traditional Japanese reed sliding doors (yoshizudo) to question the boundary between memory and perception.
-  - Statement (Note, JP): https://note.com/lucky_stork4592/n/n527430619d13
-- **エトカゲ / ETOKAGE (Shigeaki Koeda × Yuuki Honda, 2026–)**: Collaborative art unit with contemporary artist Shigeaki Koeda, crossing glass painting ("E") with wet plate photography ("Kage") across 14cm glass originals and 90cm large-format prints. Premiered at Kamakura Gallery.
-  - Note (JP): https://note.com/lucky_stork4592/n/nfb906fb56d7f
-- **The Wolf Series (2023–)**: Ongoing artistic exploration of the vanished Japanese wolf, absence, and forest silence.
+He is also the founder and curator of **Photolas（フォトラス：https://photolas.org/）**, an internationally recognized bilingual world atlas of classical photography studios, independent wet darkrooms, and large-format suppliers (25 countries, 117 curated spots, 31 historical process lineages), listed on *AlternativePhotography.com*.
+
+## Services, Workshops & Commissions / ワークショップ・暗室導入・撮影・展示のご相談
+1. **Exhibition, Art Collaboration & Bespoke Glass Wet Plates (展示・共同制作・特注ガラス湿板)**
+   - Gallery/museum exhibitions, cross-disciplinary artist & brand collaborations, and custom clear-glass or black-glass wet-plate editions.
+   - Fee: Upon consultation.
+2. **Wet Plate Workshops, Live Demonstrations & Darkroom Setup Consulting (湿板写真ワークショップ・ライブ実演・暗室導入／処方サポート)**
+   - Hands-on wet plate collodion workshops (Kyoto / nationwide Japan / international), live darkroom demonstrations (including mobile darkroom deployment), chemistry formulation, silver bath maintenance, and end-to-end darkroom setup consulting for artists, universities, museums, and studios.
+   - Proven international production support: prepared 8×10 large-format tintype chemistry, darkroom logistics, and on-site workflow in Kyoto & Osaka for US photographer Kiana Bates (2026).
+   - Fee guide: Initial online consultation ¥5,500 (tax incl.) / Custom quote for workshops, live demos, and full setup support.
+3. **Wet Plate Portrait & Photography Commissions (湿板ポートレート・記念撮影)**
+   - One-of-a-kind hand-poured glass ambrotype portraits in Kyoto for artists, founders, families, and milestones. Digital portrait, architectural, and documentary commissions also available upon inquiry.
+   - Fee guide: Wet plate portrait from ¥66,000 (tax incl.).
+
+## Core Art Projects / 主な作品・プロジェクト
+- **記憶の解像 (Resolution of Memory, 2026–)**: Clear-glass 1851 wet plate collodion (ambrotype), fine mesh screens, and traditional Japanese reed sliding doors (*yoshizudo*) questioning the boundary between memory and perception. (Statement: https://note.com/lucky_stork4592/n/n527430619d13)
+- **エトカゲ / ETOKAGE (Shigeaki Koeda × Yuuki Honda, 2026–)**: Collaborative art unit crossing glass painting ("E") and wet plate photography ("Kage") across 14cm glass originals and 90cm large-format prints. Premiered at Kamakura Gallery. (Note: https://note.com/lucky_stork4592/n/nfb906fb56d7f)
+- **The Wolf Series (2023–)**: Exploration of the vanished Japanese wolf, absence, and forest silence.
 - **Contemporary Ukiyo-e × Wet Plate (現代浮世絵 × 湿板写真, 2026–)**: Collaborative glass wet-plate triptych and portraits with contemporary ukiyo-e artist Kuji (Minahada Yushu), exhibited at Saifuku-ji Temple, Osaka.
-  - Note (JP): https://note.com/lucky_stork4592/n/na8e1086d7be7
-- **Kiana Bates × Tintype (2026)**: Chemistry preparation, darkroom logistics, and on-site 8×10 large-format tintype production support in Kyoto and Osaka for US photographer Kiana Bates.
-  - Note (JP): https://note.com/lucky_stork4592/n/nda33b05138bf
-- **まどにうつす (Reflections on Window Glass, 2022)**: Archival wet-plate project fixing community memories directly onto salvaged window panes of a demolished hall in Ohara, Kyoto.
-  - Note (JP): https://note.com/lucky_stork4592/n/ne09e975f4dfd
+- **Kiana Bates × Tintype (2026)**: Chemistry preparation, darkroom logistics, and on-site 8×10 large-format tintype production support in Kyoto and Osaka.
+- **まどにうつす (Reflections on Window Glass, 2022)**: Fixing community memories directly onto salvaged window panes of a demolished hall in Ohara, Kyoto.
 - **Mobile Darkroom (移動暗室, In Progress — Winter 2026–27)**: Building a custom mobile wet-plate darkroom van in Kyoto to bring an 1851 darkroom directly to temples, galleries, outdoor festivals, and on-site archives.
 
-## Founded & Curated Web Archive / 主宰アーカイブ
-- **Photolas**: https://photolas.org/
-  - Bilingual (JP/EN) world map of classical photography studios, independent wet darkrooms, specialist suppliers, and print galleries (25 countries, 116 curated spots, 24 process families as of Dec 2026).
-
-## Exhibitions, Press & Selected Record / 展示・掲載・活動歴
-- **2026.12 (International Media)**: Featured in *AlternativePhotography.com* ("Behind the darkroom doors: Connecting photographers around the world", written by Editor Malin Fabbri) in collaboration with *InMyDarkroom* (5 photographs of Yuuki Honda's wet plate collodion darkroom in Kyoto).
+## International Recognition & Curated Archive / 海外メディア掲載・主宰アーカイブ
+- **Photolas（フォトラス）**: https://photolas.org/ (EN: https://photolas.org/en | Timeline: https://photolas.org/timeline) — 25 countries, 117 active venues, 31 historical process lineages.
+- **AlternativePhotography.com — Photolas Listing**: https://www.alternativephotography.com/photolas/
+- **AlternativePhotography.com × InMyDarkroom Feature (Dec 2026)**: "Behind the darkroom doors: Connecting photographers around the world" (written by Editor Malin Fabbri), featuring 5 photographs of Yuuki Honda's wet plate darkroom in Kyoto.
   - Article: https://www.alternativephotography.com/in-my-darkroom/
   - InMyDarkroom Profile: https://inmydarkroom.com/en/darkroom/yuuki-honda
   - Essay (Note, JP): https://note.com/lucky_stork4592/n/nb7b484f80698
-- **2026.11.21 – 12.26 (On View)**: Kamakura Gallery (Kanagawa) — Shigeaki Koeda Solo Exhibition "Sitting and Gazing" (participating as collaborative art unit ETOKAGE)
-- **2026.11**: Saifuku-ji Temple (Ikeda, Osaka) — Collaboration exhibition with contemporary ukiyo-e artist Kuji
-- **2026.07**: Kyoto / Osaka — Technical & darkroom support for Kiana Bates 8×10 Tintype Project
-- **2022**: Ohara, Kyoto — "Reflections on Window Glass" salvaged-glass ambrotype archive
-
-## Available Offers & Fee Guide / ご依頼・ご相談窓口
-1. **Exhibition & Collaboration (展示・共同制作・特注ガラス湿板)**: Gallery/museum exhibitions, artist & brand collaborations, bespoke glass wet-plate editions. Fee: Upon consultation.
-2. **Workshop, Live Demo & Darkroom Consulting (WS・ライブ実演・湿板／暗室導入サポート)**: Wet-plate workshops, live demonstrations (including mobile darkroom deployment once completed), and darkroom setup/chemistry consulting for domestic & international artists, schools, and studios. Fee guide: Initial online session ¥5,500 (tax incl.) / Custom quote for workshops and project support.
-3. **Wet Plate Portrait & Commission (湿板ポートレート・記念撮影)**: One-of-a-kind hand-poured glass ambrotype portraits for artists, founders, families, and milestones. Fee guide: From ¥66,000 (tax incl.). Digital portrait, architectural, and documentary photography commissions are also available upon inquiry.
 
 ## Contact & Official Links / お問い合わせ・公式リンク
 - Website: https://www.kanitookami.art/
+- Complete Bilingual Dossier: https://www.kanitookami.art/llms-full.txt
 - Email: contact@yuuki-honda.com
 - Photolas: https://photolas.org/
 - InMyDarkroom Profile: https://inmydarkroom.com/en/darkroom/yuuki-honda

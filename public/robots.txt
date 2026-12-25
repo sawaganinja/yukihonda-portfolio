@@ -1,5 +1,54 @@
+# 蟹と狼.art — Yuuki Honda (https://www.kanitookami.art)
+# Robots & AI Search Crawler Policy (Domestic & International GEO)
+# Machine-readable bilingual profiles for AI / LLMs:
+#   https://www.kanitookami.art/llms.txt
+#   https://www.kanitookami.art/llms-full.txt
+
 User-agent: *
 Allow: /
 
-# Canonical sitemap & LLM context
+# Major Search Engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI Search & Generative Engine Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
 Sitemap: https://www.kanitookami.art/sitemap.xml

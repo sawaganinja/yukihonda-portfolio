@@ -835,13 +835,13 @@ function PhotolasShowcase({ lang }: { lang: Lang }) {
                 </span>
               </div>
               <div className="photolas-stat">
-                <span className="photolas-stat__num">116</span>
+                <span className="photolas-stat__num">117</span>
                 <span className="photolas-stat__label">
                   {isJa ? '厳選拠点' : 'Curated Spots'}
                 </span>
               </div>
               <div className="photolas-stat">
-                <span className="photolas-stat__num">24</span>
+                <span className="photolas-stat__num">31</span>
                 <span className="photolas-stat__label">
                   {isJa ? '写真技法系統' : 'Process Families'}
                 </span>
