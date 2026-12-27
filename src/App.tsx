@@ -237,26 +237,18 @@ const CURRENT_CV: CurrentCvItem[] = [
       'Featured alongside darkrooms in Melbourne, Paris, Berlin, and Italy with five photographs highlighting wet plate collodion work on glass plates in Kyoto.',
     href: 'https://www.alternativephotography.com/in-my-darkroom/',
   },
-  {
-    statusJa: '開催中',
-    statusEn: 'On View',
-    date: '2026.11.21 – 12.26',
-    categoryJa: 'Exhibition',
-    categoryEn: 'Exhibition',
-    titleJa: '鎌倉画廊『座して眺める』（小枝繁昭 個展）',
-    titleEn: 'Kamakura Gallery — Shigeaki Koeda "Sitting and Gazing"',
-    venueJa: '鎌倉画廊（神奈川県鎌倉市鎌倉山）',
-    venueEn: 'Kamakura Gallery, Kanagawa',
-    detailJa:
-      '現代美術家・小枝繁昭氏との共創アートユニット『エトカゲ（絵と影）』として、14cmの湿板ガラス原板と90cm大判プリントを組み合わせた作品を初発表。',
-    detailEn:
-      'Premiering collaborative works as art unit ETOKAGE (Shigeaki Koeda × Yuuki Honda), pairing 14cm glass wet-plate originals with 90cm large-format monochrome prints.',
-    href: 'https://note.com/lucky_stork4592/n/nfb906fb56d7f',
-  },
 ]
 
 /* ── CV: Past (Minimal 1-line archive) ───── */
 const PAST_CV: PastCvItem[] = [
+  {
+    date: '2026.11–12',
+    categoryJa: 'Exhibition',
+    categoryEn: 'Exhibition',
+    textJa: '鎌倉画廊『座して眺める』（小枝繁昭 個展）— アートユニット『エトカゲ』共創作品出展（神奈川・鎌倉山）',
+    textEn: 'Kamakura Gallery — Shigeaki Koeda "Sitting and Gazing" as art unit ETOKAGE (Kanagawa)',
+    href: 'https://note.com/lucky_stork4592/n/nfb906fb56d7f',
+  },
   {
     date: '2026.11',
     categoryJa: 'Exhibition',
